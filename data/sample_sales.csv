@@ -1,0 +1,26 @@
+order_id,customer_name,email,product_name,category,quantity,unit_price,order_date,shipping_address,status
+1001,John Smith,john.smith@email.com,Wireless Mouse,Electronics,2,29.99,2024-01-15,123 Main St New York NY,delivered
+1002,Sarah Johnson,sarah.j@email.com,USB-C Hub,Electronics,1,49.99,2024-01-16,456 Oak Ave Los Angeles CA,delivered
+1003,Mike Wilson,mike.w@email.com,Mechanical Keyboard,Electronics,1,129.99,2024-01-16,789 Pine Rd Chicago IL,shipped
+1004,Emily Brown,emily.b@email.com,Monitor Stand,Office,1,79.99,2024-01-17,321 Elm St Houston TX,processing
+1005,David Lee,david.lee@email.com,Webcam HD,Electronics,1,59.99,2024-01-17,654 Maple Dr Phoenix AZ,delivered
+1006,Lisa Garcia,lisa.g@email.com,Desk Lamp LED,Office,2,34.99,2024-01-18,987 Cedar Ln Philadelphia PA,shipped
+1007,James Martinez,,Wireless Charger,Electronics,3,24.99,2024-01-18,147 Birch Blvd San Antonio TX,delivered
+1008,Jennifer Taylor,jennifer.t@email.com,Laptop Bag,Accessories,1,89.99,2024-01-19,258 Spruce Way San Diego TX,processing
+1009,Robert Anderson,robert.a@email.com,Mouse Pad XL,Accessories,2,19.99,2024-01-19,369 Walnut Ct Dallas TX,delivered
+1010,Michelle Thomas,michelle.t@email.com,Cable Organizer,Office,5,12.99,2024-01-20,741 Ash Pl San Jose CA,shipped
+1011,William Jackson,william.j@email.com,USB Drive 64GB,Electronics,4,15.99,2024-01-20,852 Hickory Rd Austin TX,delivered
+1012,Amanda White,amanda.w@email.com,Bluetooth Speaker,Electronics,1,79.99,2024-01-21,963 Chestnut St Jacksonville FL,processing
+1013,Christopher Harris,chris.h@email.com,Ergonomic Chair,Furniture,1,299.99,2024-01-21,159 Poplar Ave Columbus OH,pending
+1014,Jessica Clark,jessica.c@email.com,Standing Desk,Furniture,1,449.99,2024-01-22,267 Sycamore Blvd Fort Worth TX,pending
+1015,Daniel Lewis,,Desk Organizer,Office,3,29.99,2024-01-22,378 Magnolia Dr Charlotte NC,delivered
+1016,Ashley Robinson,ashley.r@email.com,Monitor Arm,Office,1,119.99,2024-01-23,489 Willow Ln Seattle WA,shipped
+1017,Matthew Walker,matt.w@email.com,Keyboard Wrist Rest,Accessories,1,24.99,2024-01-23,591 Laurel Ct Denver CO,delivered
+1018,Stephanie Hall,steph.h@email.com,Headphone Stand,Accessories,2,29.99,2024-01-24,612 Palm Way El Paso TX,processing
+1019,Andrew Allen,andrew.a@email.com,Wireless Earbuds,Electronics,1,149.99,2024-01-24,723 Cypress Rd Boston MA,delivered
+1020,Nicole Young,nicole.y@email.com,Power Strip,Electronics,2,39.99,2024-01-25,834 Redwood Blvd Nashville TN,shipped
+1021,Kevin King,kevin.k@email.com,Office Chair Mat,Office,1,49.99,2024-01-25,945 Sequoia Dr Memphis TN,delivered
+1022,Kimberly Wright,kim.w@email.com,Document Scanner,Electronics,1,199.99,2024-01-26,156 Bamboo St Portland OR,processing
+1023,Steven Scott,steve.s@email.com,Label Maker,Office,1,69.99,2024-01-26,267 Fern Ave Oklahoma City OK,delivered
+1024,Rebecca Green,rebecca.g@email.com,Desk Fan,Office,2,34.99,2024-01-27,378 Ivy Ln Las Vegas NV,shipped
+1025,Brian Adams,brian.a@email.com,Laptop Stand,Accessories,1,59.99,2024-01-27,489 Moss Ct Louisville KY,delivered
